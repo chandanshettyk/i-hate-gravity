@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Hate Gravity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h1>I HATE GRAVITY</h1>
+
+        <button onclick="bossLogin()">
+👑 BOSS LOGIN
+</button>
+
+        <button onclick="viewerLogin()">
+    👀 VIEWER LOGIN
+</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function bossLogin() {
+
+            const pass = prompt("Enter Boss Password");
+
+            if (pass && pass.trim().toLowerCase() === "ohshit") {
+                window.location.href = "admin.html";
+            } else {
+                alert("Wrong Password");
+            }
+        }
+
+        function viewerLogin() {
+
+            const pass = prompt("Enter Viewer Password");
+
+            if (pass && pass.trim().toLowerCase() === "respect+") {
+                window.location.href = "dashboard.html";
+            } else {
+                alert("Wrong Password");
+            }
+        }
+    </script>
+
+</body>
+
+</html>
